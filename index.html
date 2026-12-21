@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b67"><title>DSP | BAST Digital Archive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<header class="topbar">
+  <div class="brand"><div class="logo">DSP</div><div><span class="eyebrow">PT DUA SAMUDERA PERKASA</span><h1>BAST Digital Archive</h1><p>Portal pengumpulan & pengarsipan dokumen</p></div></div>
+  <div class="secure"><span class="dot"></span> Document Submission Portal</div>
+</header>
+<main>
+<section class="hero">
+ <div><span class="pill">DOCUMENT CENTER</span><h2>Upload dokumen BAST<br><em>secara praktis & aman.</em></h2><p>Kirim file PDF melalui form ini. Dokumen akan direkam ke daftar arsip dan disimpan pada folder Google Drive yang telah dikonfigurasi.</p></div>
+ <div class="hero-art"><div class="orbit"></div><div class="file-card"><div class="pdf-icon">PDF</div><div><b>BAST Document</b><small>Portable Document Format</small></div><span class="check">✓</span></div><div class="mini-card">↗ <b>Archive ready</b><small>Spreadsheet • Drive</small></div></div>
+</section>
+<div class="layout">
+<section class="form-card">
+<div class="card-head"><div><span class="eyebrow blue">NEW SUBMISSION</span><h3>Form Upload BAST</h3><p>Lengkapi nama dokumen dan lampirkan file PDF.</p></div><div class="step">01 <span>/ 01</span></div></div>
+<form id="uploadForm">
+<label for="docName">Nama Dokumen <span>*</span></label>
+<input id="docName" name="docName" placeholder="Contoh: BAST Office, BAST Mess, BAST ke-2" required maxlength="150">
+<div class="hint">Gunakan nama yang mudah dicari di daftar arsip.</div>
+<label for="pdfFile">File Dokumen PDF <span>*</span></label>
+<div class="dropzone" id="dropzone">
+<input type="file" id="pdfFile" name="pdfFile" accept="application/pdf,.pdf" required>
+<div class="upload-symbol">↑</div><b id="fileTitle">Klik untuk memilih PDF</b><small id="fileSub">PDF saja • Maksimal 10 MB</small>
+</div>
+<div class="file-note"><span>ⓘ</span> Pastikan dokumen benar dan terbaca sebelum dikirim.</div>
+<button class="submit" type="submit" id="submitBtn"><span>Submit Dokumen</span><span>→</span></button>
+<div id="message" class="message" role="status"></div>
+</form>
+</section>
+<aside class="info-card">
+<div class="info-icon">▤</div><span class="eyebrow">CARA KERJA</span><h3>3 langkah mudah</h3>
+<div class="timeline"><div class="item"><span>1</span><div><b>Isi nama dokumen</b><small>Misalnya BAST Office atau BAST Mess.</small></div></div><div class="item"><span>2</span><div><b>Pilih file PDF</b><small>Ambil file dari perangkat kamu.</small></div></div><div class="item"><span>3</span><div><b>Kirim & selesai</b><small>Data dicatat dan PDF diarsipkan.</small></div></div></div>
+<div class="privacy"><span>🔒</span><div><b>Portal pengumpulan dokumen</b><small>Link PDF arsip dikelola oleh admin. Hindari mengirim file yang salah atau berisi data yang tidak diperlukan.</small></div></div>
+</aside>
+</div>
+<section class="bottom-note"><div class="bottom-icon">✓</div><div><b>Pengarsipan terpusat</b><p>Setiap pengajuan akan memiliki catatan nama dokumen, nama file, tanggal upload, dan tautan arsip.</p></div><span class="tag">DSP • GA</span></section>
+</main>
+<footer><span>PT DUA SAMUDERA PERKASA</span><span>BAST DIGITAL ARCHIVE · INTERNAL DOCUMENT PORTAL</span></footer>
+</div>
+<script src="app.js"></script>
+</body></html>
