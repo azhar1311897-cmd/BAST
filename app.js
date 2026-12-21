@@ -7,11 +7,11 @@ const dropzone=document.getElementById("dropzone");
 const form=document.getElementById("uploadForm");
 const message=document.getElementById("message");
 const submitBtn=document.getElementById("submitBtn");
-const MAX_SIZE=10*1024*1024;
+const MAX_SIZE=100*1024*1024;
 
 fileInput.addEventListener("change",()=>{
  const f=fileInput.files[0];
- if(!f){fileTitle.textContent="Klik untuk memilih PDF";fileSub.textContent="PDF saja • Maksimal 10 MB";return;}
+ if(!f){fileTitle.textContent="Klik untuk memilih PDF";fileSub.textContent="PDF saja • Maksimal 100 MB";return;}
  fileTitle.textContent=f.name;
  fileSub.textContent=(f.size/1024/1024).toFixed(2)+" MB • "+(f.type||"PDF");
  dropzone.style.borderColor="#4aa77b";
@@ -22,7 +22,7 @@ form.addEventListener("submit",async e=>{
  if(!name){showMessage("Isi nama dokumen terlebih dahulu.","error");return;}
  if(!file){showMessage("Pilih file PDF yang akan diunggah.","error");return;}
  if(!(file.type==="application/pdf"||file.name.toLowerCase().endsWith(".pdf"))){showMessage("File harus berformat PDF.","error");return;}
- if(file.size>MAX_SIZE){showMessage("Ukuran file maksimal 10 MB.","error");return;}
+ if(file.size>MAX_SIZE){showMessage("Ukuran file maksimal 100 MB.","error");return;}
  if(GAS_URL.startsWith("PASTE_")){showMessage("Tampilan siap. Backend Google Apps Script belum disambungkan. Lihat README untuk langkah integrasi.","error");return;}
  submitBtn.disabled=true;submitBtn.querySelector("span").textContent="Mengunggah...";
  try{
